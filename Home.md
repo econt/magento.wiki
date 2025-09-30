@@ -13,6 +13,10 @@
 * Magento версия 2.4.4 и по-нова
 * PHP версия 8.1 и по-нова
 
+## Лиценз
+
+MIT
+
 ## Поддръжка
 
 * Изпратете имей на [support_integrations@econt.com](mailto:support_integrations@econt.com)
